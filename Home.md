@@ -1,1 +1,9 @@
-Welcome to the kanban wiki!
+# [todo]
+## data handling
+### versionone synch
+* import epic data from v1 (filtered by corpInterest = true)
+* looks like v1 direct API sucks - so excel import more viable (phpexcel looks good)
+* load epic excel 
+* compare and diff with kanban data (https://github.com/benjamine/JsonDiffPatch) 
+* let kanban admin decide (slickgrid) which diff data to sync
+
