@@ -10,3 +10,8 @@
 * use PDO for some more robust data layer
 * CRUD stuff for kanban entities
 
+##iteration 2014-03-19
+* status / RAG on initiatives 
+* especially those crossing the redline (e.g. percentage of delyed items as metric)
+* KPI => show actual + target + gap in separate columns
+* smaller results 
