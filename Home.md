@@ -15,3 +15,11 @@
 * especially those crossing the redline (e.g. percentage of delyed items as metric)
 * KPI => show actual + target + gap in separate columns
 * smaller results 
+* metric columns 
+** separate goal and potentials (risk+opportunities) from forecast2 group
+** make metric columns removable and reactive design (we need to only show forecast1 + potentials e.g.) => so just hiding the stuff is not suffcient => rerender with new coords is needed
+
+## zooming ?
+* spike needed 
+* all hardcoded x,y offsets need to be refactored into domain values ...
+
