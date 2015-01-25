@@ -1,5 +1,5 @@
 20140404
-
+========
 
 kanban_metrics
 
@@ -11,7 +11,7 @@ kanban_metrics
 
 
 20140408
-
+=========
 initiatives:
 -------------
 * added new field "onKanban" (INT)
@@ -31,10 +31,8 @@ targets:
 
 
 20140409
-
+==========
 * fixed subheadlines of metric timelines 
-
-
 
 
 
@@ -147,9 +145,6 @@ mongodump --db kanban
 v1 admin console from now on in PRODUCTION :-)
 * insert, update, delete OK
 
-added 2 items
-+ CHRONOS
-+ UK market regulation
 
 
 IDEA = daily / weekly auto generated report / pix / newly added items / changes / etc
@@ -274,15 +269,6 @@ when locale crah abort...
 =======
 check nodejs / mongo environment on PROD system
 
-hallo,
-hier spricht nick bist du wieder in VIE oder noch in US ? wir sollten uns mal zammsetzen und das setup auf dem ea kistl für die mongo, node , restify gschichten machen  würd gern im lauf der der nexten 1-2 wochen den switch von mysql/php machen => des homma jetzt davaon wenn man mir neues spielzeug zeigt :O)
-als nextes brauchma dann noch an docker container ...... scherz (noch) 
-
-	mongo db hab ich auf dem ea kistl auch noch ned gefunden 
-	node binary is no ned im path drinnen  beabsichtigt ? 
-	netzwerk / url / domain für das json/mongo/ restify gateway (rennt auf dev mal einfach auf localhost)
-
-
 
 
 -----
@@ -305,8 +291,6 @@ tools
 new mongodump on DEV
 
 + mongodump  --db kanban --out mongodump_DEV_20140506_0946
-
-
 
 
 
@@ -921,25 +905,6 @@ import latest PI snapshot
 mongoimport ./x2014jun26.json --jsonArray --db kanban --drop --collection org2014jun26
 
 
-
-20140722
---------
-* latest PI export import
-
-1) get xls from HYD (the one from HR is manipulated and stripped down ;-) 
-2) use node xlsx2json => edit code 
-3) done :-)
-4) add endpoint in kanban_node_gateway.js
-5) mongoimport ./x2014jul18.json --jsonArray --db kanban --drop --collection org2014jul18
-6) add menu entry in org_tree.php
-7) restart node_kanban_gateway
-7.1) change default data in org_tree.js
-
-8) PROD => winscp x2014jul18.json
-9) mongoimport ./x2014jul18.json --jsonArray --db kanban --drop --collection org2014jul18
-10) winscp org_ree.php + node_kanban_gateway
-11) restart kanbangateway  (kanban_node_gateway.sh restart)
-
 voila
 
 [TODO]
@@ -1357,8 +1322,6 @@ console:
 var _items = []
 for (var i in filteredInitiativeData){var _f = filteredInitiativeData[i];_items.push({itemRef:_f._id,itemView:{sublaneOffset:_f.sublaneOffset,size:_f.size,lanePath:_f.lanePath,accuracy:_f.accuracy}})}
 
-JSON.stringify(_items)
-"[{"itemRef":"536b27672940aa15bf4cd205","itemView":{"sublaneOffset":"-10","size":"5","lanePath":"b2c gaming/topline/bwin/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1fb","itemView":{"sublaneOffset":-10,"size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1fa","itemView":{"sublaneOffset":13,"size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"53ac11e99a5e2fd7e0df10f3","itemView":{"sublaneOffset":"10","size":6,"lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"53f704c89a5e2fd7e0df393b","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd200","itemView":{"sublaneOffset":"-15","size":"7","lanePath":"b2c gaming/topline/bwin/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd260","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/bwin/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1f9","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"54ae9a60be85f7807e8fa634","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/bwin/market","accuracy":10}},{"itemRef":"54ae9a92be85f7807e8fa637","itemView":{"sublaneOffset":-11,"size":7,"lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd25f","itemView":{"sublaneOffset":8,"size":5,"lanePath":"b2c gaming/topline/bwin/touch","accuracy":10}},{"itemRef":"54aea4cebe85f7807e8fa64c","itemView":{"sublaneOffset":"","size":5,"lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd21a","itemView":{"sublaneOffset":0,"size":"6","lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"54afab53be85f7807e8fa664","itemView":{"sublaneOffset":"-10","size":5,"lanePath":"b2c gaming/topline/bwin/market","accuracy":10}},{"itemRef":"54afb971be85f7807e8fa686","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/bwin/market","accuracy":10}},{"itemRef":"538f0f2d9a5e2fd7e0deda87","itemView":{"sublaneOffset":-6,"size":7,"lanePath":"b2c gaming/topline/bwin/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1f7","itemView":{"sublaneOffset":"10","size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"54b790c84364a72e9ef8e550","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1fd","itemView":{"sublaneOffset":"10","size":"8","lanePath":"b2c gaming/topline/bwin/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd20b","itemView":{"sublaneOffset":9,"size":"5","lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd209","itemView":{"sublaneOffset":-6,"size":"5","lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd207","itemView":{"sublaneOffset":-42,"size":"9","lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1fc","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd206","itemView":{"sublaneOffset":"-5","size":15,"lanePath":"b2c gaming/topline/bwin/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd1f6","itemView":{"sublaneOffset":"","size":"8","lanePath":"b2c gaming/topline/bwin/touch","accuracy":10}},{"itemRef":"54b4efd5be85f7807e8fa6c5","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd258","itemView":{"sublaneOffset":-1,"size":"5","lanePath":"b2c gaming/topline/bwin/click","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd221","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/topline/foxy/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd222","itemView":{"sublaneOffset":"8","size":"7","lanePath":"b2c gaming/topline/foxy/product","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd223","itemView":{"sublaneOffset":null,"size":"7","lanePath":"b2c gaming/topline/foxy/touch","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd225","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/topline/foxy/product","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd226","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/topline/foxy/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd220","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/foxy/product","accuracy":10}},{"itemRef":"53f70a609a5e2fd7e0df393e","itemView":{"sublaneOffset":"","size":5,"lanePath":"b2c gaming/topline/pp/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd217","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/pp/touch","accuracy":"10"}},{"itemRef":"53f7070f9a5e2fd7e0df393d","itemView":{"sublaneOffset":20,"size":7,"lanePath":"b2c gaming/topline/pp/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd216","itemView":{"sublaneOffset":"5","size":"5","lanePath":"b2c gaming/topline/pp/enabling","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd212","itemView":{"sublaneOffset":"-10","size":"7","lanePath":"b2c gaming/topline/pp/market","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd211","itemView":{"sublaneOffset":"12","size":"7","lanePath":"b2c gaming/topline/pp/touch","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd219","itemView":{"sublaneOffset":"-8","size":"7","lanePath":"b2c gaming/topline/pp/enabling","accuracy":"10"}},{"itemRef":"54afb9febe85f7807e8fa689","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/pp/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd210","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/pp/touch","accuracy":10}},{"itemRef":"54ad4486be85f7807e8fa5fb","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/pp/touch","accuracy":10}},{"itemRef":"538f0b899a5e2fd7e0deda84","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/pp/product","accuracy":10}},{"itemRef":"54afa21cbe85f7807e8fa652","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/pp/touch","accuracy":10}},{"itemRef":"538f0bfe9a5e2fd7e0deda85","itemView":{"sublaneOffset":"","size":5,"lanePath":"b2c gaming/topline/premium/touch","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd227","itemView":{"sublaneOffset":-10,"size":"7","lanePath":"b2c gaming/topline/premium/product","accuracy":10}},{"itemRef":"54ae9e47be85f7807e8fa642","itemView":{"sublaneOffset":-12,"size":5,"lanePath":"b2c gaming/topline/premium/product","accuracy":10}},{"itemRef":"54ae9cf9be85f7807e8fa639","itemView":{"sublaneOffset":3,"size":7,"lanePath":"b2c gaming/topline/premium/product","accuracy":10}},{"itemRef":"538f20869a5e2fd7e0deda8e","itemView":{"sublaneOffset":"10","size":5,"lanePath":"b2c gaming/topline/premium/product","accuracy":10}},{"itemRef":"54ad6cd2be85f7807e8fa629","itemView":{"sublaneOffset":"10","size":7,"lanePath":"b2c gaming/topline/premium/touch","accuracy":10}},{"itemRef":"538f20869a5e2fd7e0deda8f","itemView":{"sublaneOffset":"5","size":5,"lanePath":"b2c gaming/topline/premium/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd22c","itemView":{"sublaneOffset":"","size":"8","lanePath":"b2c gaming/topline/casino/product","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd22b","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/casino/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd25a","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/topline/casino/product","accuracy":10}},{"itemRef":"54ae9daabe85f7807e8fa63e","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/casino/product","accuracy":10}},{"itemRef":"538f181e9a5e2fd7e0deda8a","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/casino/product","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd265","itemView":{"sublaneOffset":"","size":"7","lanePath":"b2c gaming/topline/casino/market","accuracy":10}},{"itemRef":"54ae9daabe85f7807e8fa63c","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/topline/casino/product","accuracy":10}},{"itemRef":"53f706c19a5e2fd7e0df393c","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/devops","accuracy":10}},{"itemRef":"538f0f929a5e2fd7e0deda88","itemView":{"sublaneOffset":"-12","size":7,"lanePath":"b2c gaming/enabling/techdebt/leanops","accuracy":10}},{"itemRef":"54afa936be85f7807e8fa658","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/architecture","accuracy":10}},{"itemRef":"54afaa8abe85f7807e8fa65d","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/enabling","accuracy":10}},{"itemRef":"54afaaf3be85f7807e8fa661","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/architecture","accuracy":10}},{"itemRef":"54afb4f9be85f7807e8fa678","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/enabling","accuracy":10}},{"itemRef":"54afb655be85f7807e8fa67b","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/enabling","accuracy":10}},{"itemRef":"54b636354364a72e9ef8e53b","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd264","itemView":{"sublaneOffset":null,"size":"7","lanePath":"b2c gaming/enabling/techdebt/agile","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd231","itemView":{"sublaneOffset":"","size":"6","lanePath":"b2c gaming/enabling/techdebt/architecture","accuracy":"10"}},{"itemRef":"54ad6d30be85f7807e8fa62d","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/architecture","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd26a","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/techdebt/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd237","itemView":{"sublaneOffset":"-10","size":"6","lanePath":"b2c gaming/enabling/techdebt/leanops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd238","itemView":{"sublaneOffset":"","size":"6","lanePath":"b2c gaming/enabling/techdebt/leanops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd239","itemView":{"sublaneOffset":"10","size":"5","lanePath":"b2c gaming/enabling/techdebt/leanops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd23a","itemView":{"sublaneOffset":-18,"size":"7","lanePath":"b2c gaming/enabling/techdebt/devops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd23b","itemView":{"sublaneOffset":8,"size":"5","lanePath":"b2c gaming/enabling/techdebt/devops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd23c","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/enabling/techdebt/devops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd23e","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/enabling/techdebt/devops","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd233","itemView":{"sublaneOffset":"-10","size":"6","lanePath":"b2c gaming/enabling/techdebt/architecture","accuracy":"10"}},{"itemRef":"54aea0cdbe85f7807e8fa649","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd250","itemView":{"sublaneOffset":"","size":"6","lanePath":"b2c gaming/enabling/shared/enabling","accuracy":10}},{"itemRef":"54afb7a2be85f7807e8fa67f","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/shared/entIT","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd25b","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/enabling/shared/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd25c","itemView":{"sublaneOffset":"","size":"5","lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}},{"itemRef":"54afb026be85f7807e8fa66c","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd257","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/enabling/shared/enabling","accuracy":"10"}},{"itemRef":"54ad4922be85f7807e8fa606","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/shared/enabling","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd256","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/enabling/shared/CS","accuracy":"10"}},{"itemRef":"538f0fcb9a5e2fd7e0deda89","itemView":{"sublaneOffset":"-15","size":7,"lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd255","itemView":{"sublaneOffset":null,"size":"5","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"54afbabbbe85f7807e8fa68c","itemView":{"sublaneOffset":7,"size":7,"lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd243","itemView":{"sublaneOffset":"-12","size":"6","lanePath":"b2c gaming/enabling/shared/enabling","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd245","itemView":{"sublaneOffset":"0","size":"7","lanePath":"b2c gaming/enabling/shared/CS","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd247","itemView":{"sublaneOffset":"20","size":"5","lanePath":"b2c gaming/enabling/shared/enabling","accuracy":10}},{"itemRef":"54aea59bbe85f7807e8fa64f","itemView":{"sublaneOffset":"","size":7,"lanePath":"b2c gaming/enabling/shared/entIT","accuracy":10}},{"itemRef":"536b27672940aa15bf4cd248","itemView":{"sublaneOffset":"","size":"6","lanePath":"b2c gaming/enabling/shared/people","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd249","itemView":{"sublaneOffset":"-18","size":"6","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd24a","itemView":{"sublaneOffset":"12","size":"6","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd24b","itemView":{"sublaneOffset":"10","size":"6","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd24c","itemView":{"sublaneOffset":"5","size":"6","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd24d","itemView":{"sublaneOffset":"-10","size":"6","lanePath":"b2c gaming/enabling/shared/entIT","accuracy":"10"}},{"itemRef":"536b27672940aa15bf4cd24e","itemView":{"sublaneOffset":"-15","size":5,"lanePath":"b2c gaming/enabling/shared/marketing","accuracy":10}}]"					
 
 
 
