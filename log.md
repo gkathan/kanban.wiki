@@ -1523,7 +1523,8 @@ d.responseJSON = array of objects
 
 
 
-
+adding bower
+============
 * playing with bower clientside package manager
 * bower.json for kanban2.0
 => wiki2html is not in github 
@@ -1532,7 +1533,8 @@ d.responseJSON = array of objects
 http://stackoverflow.com/questions/14079833/how-to-change-bowers-default-components-folder
 => installs stuff into public/javascripts/components
 
-== adding grunt ==
+adding grunt 
+============
 http://gruntjs.com/getting-started
 
 http://bocoup.com/weblog/introducing-grunt/
@@ -1593,7 +1595,8 @@ https://www53.v1host.com/kathanat
 
 
 
-===============learn howto work with modules in node ===================
+learn howto work with modules in node 
+===================
 http://nodejs.org/docs/latest/api/modules.html
 
 quite simple 
